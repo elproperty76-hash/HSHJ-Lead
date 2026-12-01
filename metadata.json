@@ -1,0 +1,8 @@
+{
+  "name": "Harmonia Student House - Laporan Lead Sales",
+  "description": "Aplikasi laporan lead sales dan jadwal survei Harmonia Student House Jatinangor dengan sinkronisasi otomatis Google Sheets (el.property76@gmail.com) serta ekspor Excel dan PDF.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
